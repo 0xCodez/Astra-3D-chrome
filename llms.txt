@@ -1,0 +1,19 @@
+# Astra 3D Chrome
+
+> Local Blender workflow for building and photographing moving mirror-metal objects in procedural environments.
+
+## Start
+
+- [Overview](README.md)
+- [Installation and commands](START_HERE.md)
+- [Project instructions](AGENTS.md)
+- [Reusable project skill](.agents/skills/astra-3d-chrome/SKILL.md)
+
+## Make a subject
+
+- [Model interface and output files](docs/MODELLING.md)
+- [Camera, light and optics](docs/STYLE.md)
+- [Russian quick start](docs/RU.md)
+- [Local model example](examples/orbit.py)
+- [Look preset](styles/blue-hour.json)
+- [Source notes](docs/SOURCES.md)
